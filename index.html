@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOPI MANTEN | Coffee & Couple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <a href="#" class="logo-link">Kopi Manten</a>
+                <p class="logo-tagline">Coffee & Couple</p>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-item active" data-cat="all">All Menu</div>
+                <div class="nav-item" data-cat="1">Based Coffee</div>
+                <div class="nav-item" data-cat="2">Based Tea & Choco</div>
+                <div class="nav-item" data-cat="3">Calon Manten</div>
+                <div class="nav-item" data-cat="4">Snacks</div>
+            </nav>
+
+            <div style="margin-top: auto; padding: 20px; background: rgba(255,255,255,0.03); border-radius: 12px;">
+                <p style="font-size: 11px; color: var(--text-muted);">Buka Setiap Hari</p>
+                <p style="font-size: 11px; color: var(--text-muted);">10:00 - 22:00 WIB</p>
+                <p style="font-size: 12px; font-weight: 700; color: var(--primary); margin-top: 10px;">@kopimanten.id</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="section-header">
+                <p style="color: var(--primary); font-weight: 700; font-size: 14px; margin-bottom: 8px;">DIGITAL MENU</p>
+                <h2 id="current-category">All Menu</h2>
+            </header>
+
+            <!-- Filter Tabs for Mobile/Quick Access -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-cat="all">All</button>
+                <button class="filter-btn" data-cat="1">Coffee</button>
+                <button class="filter-btn" data-cat="2">Tea & Choco</button>
+                <button class="filter-btn" data-cat="3">Single Serve</button>
+                <button class="filter-btn" data-cat="4">Food</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-list">
+                <!-- Injected via app.js -->
+            </div>
+        </main>
+
+        <!-- Floating Cart Drawer -->
+        <div class="cart-drawer" id="cart-drawer">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h3 style="font-size: 18px;">Your Selection</h3>
+                <span id="close-cart" style="cursor: pointer; opacity: 0.5;">×</span>
+            </div>
+            
+            <div id="cart-content" style="max-height: 250px; overflow-y: auto; margin-bottom: 20px;">
+                <!-- Product summary -->
+            </div>
+
+            <div id="pricing-summary" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px;">
+                <!-- Calculation results -->
+            </div>
+
+            <button class="checkout-btn">Checkout Menu</button>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
